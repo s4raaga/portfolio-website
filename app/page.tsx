@@ -17,7 +17,7 @@ export default function Home() {
         <p className="text-lg md:text-xl text-gray-600 font-light mb-12 leading-relaxed">
           Mechatronics Engineering & Mathematical AI at UQ.
           <br />
-          Delusionally optimistic & always up to something!
+          Probably out building something & being delusionally optimistic.
         </p>
 
         {/* Links */}
