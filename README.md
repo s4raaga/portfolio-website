@@ -1,26 +1,6 @@
-# Sara Arsenio Portfolio
+# Portfolio Website
 
-Hyper minimalistic portfolio landing page.
+Nonchalant landing page. 
 
-## Getting Started
+https://saraarsenio.com/
 
-Install dependencies:
-```bash
-npm install
-```
-
-Run development server:
-```bash
-npm run dev
-```
-
-Open [http://localhost:3000](http://localhost:3000)
-
-## Build
-
-```bash
-npm run build
-npm start
-```
-
-# portfolio-website
